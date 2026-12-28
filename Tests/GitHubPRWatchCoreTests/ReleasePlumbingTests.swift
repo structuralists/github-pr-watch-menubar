@@ -6,7 +6,7 @@ import Testing
     @Test func namesFollowTheRepo() {
         #expect(AppIdentity.repoName == "github-pr-watch-menubar")
         #expect(AppIdentity.bundleIdentifier == "dev.lubelski.github-pr-watch-menubar")
-        #expect(AppIdentity.gitHubRepository == "lubelski/github-pr-watch-menubar")
+        #expect(AppIdentity.gitHubRepository == "structuralists/github-pr-watch-menubar")
     }
 
     @Test func keychainAndDataFolderUseTheNewNames() {

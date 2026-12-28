@@ -88,7 +88,7 @@ Settings, views and the last snapshot live in `~/Library/Application Support/git
 
 ## Updating
 
-Release builds update themselves with [Sparkle 2](https://sparkle-project.org). The feed is `appcast.xml` on the latest GitHub Release, `https://github.com/lubelski/github-pr-watch-menubar/releases/latest/download/appcast.xml`, and updates are signed with the key pair the owner's other apps share. Its public half is `scripts/sparkle-public-key.txt`.
+Release builds update themselves with [Sparkle 2](https://sparkle-project.org). The feed is `appcast.xml` on the latest GitHub Release, `https://github.com/structuralists/github-pr-watch-menubar/releases/latest/download/appcast.xml`, and updates are signed with the key pair the owner's other apps share. Its public half is `scripts/sparkle-public-key.txt`.
 
 - Only a release build has the feed. `scripts/release.sh` passes it and the public key to `bundle.sh`, which writes `SUFeedURL` and `SUPublicEDKey` into Info.plist. A plain `bundle.sh` build never updates itself, so a development copy is never replaced by a release.
 - It checks about once a day, downloads the update, and relaunches into it as soon as the app is idle: no window open, not in front, no sign-in under way, and no poll running. Until then the update waits. The rule is `AppUpdates` in Core, with tests.
@@ -111,8 +111,8 @@ To add this repo to the poller, add this section to `mac-app-release-poller/conf
 
 ```ini
 [repo github-pr-watch-menubar]
-clone_url = https://github.com/lubelski/github-pr-watch-menubar.git
-github = lubelski/github-pr-watch-menubar
+clone_url = https://github.com/structuralists/github-pr-watch-menubar.git
+github = structuralists/github-pr-watch-menubar
 description = a read-only menu bar app with a main window that watches GitHub pull requests in chosen repos and sends native notifications when one needs the user; it never writes to GitHub
 # The render tool, docs, and icon scripts do not ship in the app.
 shipping_paths =

@@ -41,7 +41,7 @@
 #
 # Environment, all optional:
 #   PRWATCH_RELEASE_REPO          The GitHub repository that hosts releases. Defaults to
-#                                 lubelski/github-pr-watch-menubar. Installed copies
+#                                 structuralists/github-pr-watch-menubar. Installed copies
 #                                 download the feed and the zip without signing in, so it
 #                                 must be public.
 #   NOTARY_KEY_FILE               The API key's .p8 file, its key ID, and its issuer ID.
@@ -73,7 +73,7 @@ else
   [[ "$VERSION" =~ ^[0-9]+\.[0-9]+(\.[0-9]+)?$ ]] || usage
 fi
 
-REPO="${PRWATCH_RELEASE_REPO:-lubelski/github-pr-watch-menubar}"
+REPO="${PRWATCH_RELEASE_REPO:-structuralists/github-pr-watch-menubar}"
 NOTARY_PROFILE="${PRWATCH_NOTARY_PROFILE:-AIMeter}"
 TAG="v$VERSION"
 SPARKLE_BIN=.build/artifacts/sparkle/Sparkle/bin

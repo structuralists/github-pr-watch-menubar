@@ -9,7 +9,7 @@ public enum AppIdentity {
     /// `CFBundleIdentifier`, written by `scripts/bundle.sh`. Also the Keychain service.
     public static let bundleIdentifier = "dev.lubelski.\(repoName)"
     /// The GitHub repository that hosts the source and the releases.
-    public static let gitHubRepository = "lubelski/\(repoName)"
+    public static let gitHubRepository = "structuralists/\(repoName)"
     /// The Info.plist key `scripts/bundle.sh` writes the short commit hash into.
     public static let gitCommitKey = "PRWatchGitCommit"
 }
